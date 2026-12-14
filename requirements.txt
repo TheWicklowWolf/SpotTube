@@ -8,3 +8,4 @@ yt_dlp[default]==2026.12.12
 spotipy
 spotipy_anon==1.5.7
 thefuzz==0.22.1
+python-socketio==5.19.0
